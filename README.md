@@ -2,6 +2,9 @@
 
 My personal notes while learning the Linux command line.
 
+Tutorial by : 
+https://www.youtube.com/watch?v=v392lEyM29A
+
 ## Navigation
 
 | Command | What it does | Example |
