@@ -1,8 +1,4 @@
-# HowToLinux-Foundation-
-Documenting about myself learning linux.
-
 # Learning Linux: Basic Commands
-https://www.youtube.com/watch?v=v392lEyM29A
 
 My personal notes while learning the Linux command line.
 
@@ -43,6 +39,15 @@ My personal notes while learning the Linux command line.
 - `-n` is the flag that sets how many lines to show.
 - If you skip `-n`, both commands default to **10 lines**, so `head log.txt` is the same as `head -n 10 log.txt`.
 
+## Searching
+
+| Command | What it does | Example |
+|---|---|---|
+| `grep <text> <file>` | Search for text inside a file and print the matching lines | `grep error log.txt` |
+| `grep -i <text> <file>` | Ignore upper/lower case | `grep -i error log.txt` |
+| `grep -n <text> <file>` | Show line numbers of matches | `grep -n error log.txt` |
+| `grep -r <text> <folder>` | Search through all files in a folder | `grep -r error logs/` |
+
 ## Quick practice
 
 ```bash
@@ -61,5 +66,4 @@ rm -r linux-practice      # clean up
 - `pwd` (show current location)
 - `cat` (print a whole file)
 - `man <command>` (read the manual for any command)
-- `grep` (search inside files)
 - `chmod` (file permissions)
