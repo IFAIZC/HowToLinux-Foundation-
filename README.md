@@ -50,6 +50,10 @@ https://www.youtube.com/watch?v=v392lEyM29A
 | `grep -i <text> <file>` | Ignore upper/lower case | `grep -i error log.txt` |
 | `grep -n <text> <file>` | Show line numbers of matches | `grep -n error log.txt` |
 | `grep -r <text> <folder>` | Search through all files in a folder | `grep -r error logs/` |
+| `find <folder> -name <name>` | Find files or folders by **name** | `find . -name "todo.txt"` |
+| `find <folder> -type f` | Find only files (`-type d` for directories only) | `find . -type f -name "*.txt"` |
+
+> **grep vs find:** `grep` searches *inside* files for text. `find` searches for files and folders by name or type. The `.` means "the current directory".
 
 ## Quick practice
 
@@ -63,10 +67,3 @@ ls                        # see what we have
 cd ..                     # go back up
 rm -r linux-practice      # clean up
 ```
-
-## Things to learn next
-
-- `pwd` (show current location)
-- `cat` (print a whole file)
-- `man <command>` (read the manual for any command)
-- `chmod` (file permissions)
