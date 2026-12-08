@@ -2,6 +2,7 @@
 Documenting about myself learning linux.
 
 # Learning Linux: Basic Commands
+https://www.youtube.com/watch?v=v392lEyM29A
 
 My personal notes while learning the Linux command line.
 
