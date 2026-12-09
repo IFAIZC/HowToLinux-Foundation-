@@ -55,7 +55,7 @@ https://www.youtube.com/watch?v=v392lEyM29A
 
 > **grep vs find:** `grep` searches *inside* files for text. `find` searches for files and folders by name or type. The `.` means "the current directory".
 
-## Permissions (chmod, rwx)
+## Permissions (chmod AKA "Change Mode", rwx)
 
 Run `ls -l` to see permissions. Example output: `-rwxr-xr--`
 
