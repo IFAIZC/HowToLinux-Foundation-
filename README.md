@@ -60,7 +60,7 @@ https://www.youtube.com/watch?v=v392lEyM29A
 Run `ls -l` to see permissions. Example output: `-rwxr-xr--`
 
 EXAMPLE
-chmod -R u=rwx,g=,o= DIRECTORY
+chmod -R u=rwx,g=,o= DIRECTORY > (chmod -R u=rwx,g=rwx,o=rwx private) 
 
 | Letter | Meaning | Number |
 |---|---|---|
