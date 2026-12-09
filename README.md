@@ -55,6 +55,38 @@ https://www.youtube.com/watch?v=v392lEyM29A
 
 > **grep vs find:** `grep` searches *inside* files for text. `find` searches for files and folders by name or type. The `.` means "the current directory".
 
+## Permissions (chmod, rwx)
+
+Run `ls -l` to see permissions. Example output: `-rwxr-xr--`
+
+| Letter | Meaning | Number |
+|---|---|---|
+| `r` | read | 4 |
+| `w` | write | 2 |
+| `x` | execute (run it / enter the folder) | 1 |
+| `-` | no permission | 0 |
+
+Permissions come in three groups, in this order:
+
+```
+-   rwx   r-x   r--
+|    |     |     |
+|    |     |     +-- others (everyone else)
+|    |     +-------- group
+|    +-------------- user (owner)
++------------------- file type (- = file, d = directory)
+```
+
+Add the numbers together for each group: `rwx` = 4+2+1 = **7**, `r-x` = 4+0+1 = **5**, `r--` = **4**.
+
+| Command | What it does |
+|---|---|
+| `chmod 755 file` | Owner: rwx, group: r-x, others: r-x |
+| `chmod 644 file` | Owner: rw-, group: r--, others: r-- (typical for normal files) |
+| `chmod +x script.sh` | Make a file executable |
+| `chmod u+x file` | Add execute for the **u**ser only (`g` = group, `o` = others, `a` = all) |
+| `chmod go-w file` | Remove write from group and others |
+
 ## Quick practice
 
 ```bash
