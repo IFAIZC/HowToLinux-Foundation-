@@ -91,6 +91,11 @@ Add the numbers together for each group: `rwx` = 4+2+1 = **7**, `r-x` = 4+0+1 = 
 | `chmod go-w file` | Remove write from group and others |
 | `sudo chown -R root contacts` | Change owner of the file permission |
 
+Quick difference:
+
+chmod changes what can be done (read, write, execute)
+chown changes who the rules apply to
+
 ## Quick practice
 
 ```bash
