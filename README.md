@@ -89,6 +89,7 @@ Add the numbers together for each group: `rwx` = 4+2+1 = **7**, `r-x` = 4+0+1 = 
 | `chmod +x script.sh` | Make a file executable |
 | `chmod u+x file` | Add execute for the **u**ser only (`g` = group, `o` = others, `a` = all) |
 | `chmod go-w file` | Remove write from group and others |
+| `sudo chown -R root contacts` | Change owner of the file permission |
 
 ## Quick practice
 
