@@ -96,6 +96,27 @@ Quick difference:
 chmod changes what can be done (read, write, execute)
 chown changes who the rules apply to
 
+## Groups
+
+1. Create & Verify the Group
+
+• Create a standard group: sudo groupadd developers
+• Create a system group (for services/daemons): sudo groupadd -r appservice
+• Check that it was created: Run getent group developers or grep developers /etc/group.
+
+2. Add Users to the Group
+
+Once the group exists, add users to it so they get group access:
+• Add an existing user without removing their other groups: sudo usermod -aG developers alice
+• Add a user when creating their account: sudo useradd -m -G developers bob
+• Check a user's groups: Run groups alice (or id alice). Note: Users who are already logged in may need to log out and back in—or run newgrp developers—for the new group membership to apply to their active session.
+
+3. Updaten to change the folder/file's group permission
+
+• Recursive changes: Add -R (chgrp -R group folder/) to update a directory and everything inside it.
+
+
+
 ## Quick practice
 
 ```bash
