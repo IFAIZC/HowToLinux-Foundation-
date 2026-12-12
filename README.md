@@ -116,6 +116,92 @@ Once the group exists, add users to it so they get group access:
 • Recursive changes: Add -R (chgrp -R group folder/) to update a directory and everything inside it.
 
 
+## Input / Output Redirection
+
+**The 3 streams**
+Every command works with three streams:
+
+**Stream	Name	What it is	Default**
+Input	stdin	What goes into a command	Keyboard
+Output	stdout	Normal results	Screen
+Errors	stderr	Error messages	Screen
+
+*Output and errors both show on screen, but they are separate streams. That is why they can be sent to different places.
+
+**The 4 symbols**
+Symbol	What it does	Example
+>	Saves output to a file and overwrites it	ls > files.txt
+>>	Saves output to a file and adds to the end	echo "hi" >> notes.txt
+2>	Saves errors to a file	ls /fake 2> errors.txt
+|	Sends one command's output into another command	cat log.txt | grep "error"
+
+**Notes:**
+No space between 2 and >. 2 > does not work.
+> can wipe a file. Use >> to keep what is already there.
+2>> adds errors to the end of a file instead of overwriting.
+> and >> capture text a command prints. They are not like mv, which moves a file that already exists.
+Commands used with them
+Command	What it does
+echo "text"	Prints text. Add > to save it to a file
+cat file	Shows a file's contents
+grep "word" file	Shows only the lines containing the word
+grep -i	Same, but ignores upper/lower case
+wc -l	Counts lines
+
+echo prints and > saves. They are two separate jobs. > needs a command that produces output, so "hello" > file.txt does not work on its own.
+
+Why ls /fake is used for the error example
+
+ls lists the contents of a folder. /fake is a folder that does not exist, so ls prints an error:
+
+ls: cannot access '/fake': No such file or directory
+
+That gives an error to practise saving with 2>. Any folder name that does not exist works the same way.
+
+Absolute vs relative path
+
+/fake is an absolute path. It starts from the root / of the file system.
+fake is a relative path. It looks inside the folder you are currently in.
+
+> alone does not catch the error, because > only saves normal output:
+
+ls /fake > out.txt     # error still shows on screen, out.txt is empty
+ls /fake 2> out.txt    # error is saved in out.txt
+
+To split normal output and errors in one command:
+
+ls /home /fake > output.txt 2> errors.txt
+Creating a text file with content
+echo "hello" > notes.txt      # one line (overwrites)
+echo "world" >> notes.txt     # add another line
+nano notes.txt                # edit by hand (Ctrl+O save, Ctrl+X exit)
+
+**Create an empty file with touch notes.txt.**
+
+**Real-world uses:**
+ipconfig /all > info.txt                    # save network details for a ticket
+cat log.txt | grep "error" > errors.txt     # find errors in a log and save them
+grep "error" log.txt | wc -l                # count how many errors
+ls | wc -l                                  # count files in a folder
+Practice: mini log report
+mkdir ~/practice && cd ~/practice
+
+echo "login ok" > log.txt
+echo "error: disk full" >> log.txt
+echo "login ok" >> log.txt
+echo "error: wrong password" >> log.txt
+echo "login ok" >> log.txt
+
+cat log.txt                                 # all 5 lines
+grep "error" log.txt > errors-only.txt      # save only error lines
+cat errors-only.txt                         # 2 lines
+grep "error" log.txt | wc -l                # prints 2
+ls /fake 2> problems.txt                    # save the error
+cat problems.txt                            # shows "No such file or directory"
+Quick recap
+> overwrite, >> append, 2> errors, | chain commands.
+Output and errors are separate streams.
+Redirection is the base for logs, troubleshooting, and scripting.
 
 ## Quick practice
 
