@@ -131,7 +131,7 @@ Once the group exists, add users to it so they get group access:
 - echo "testing I/0" > files.txt (*Hey, save and add "x" this output into files.txt)
 - echo "hi world" >> files.txt (*Hey, save and add "x" to the end of files.txt)
 - cat files.txt | grep "testing" (*Hey, please open files.txt AND find the word "testing")
-- `testing` I/O
+- `testing` I/O (*The testing will be highlighted by the terminal, since we use `grep` above)
 
 ## Quick practice
 
