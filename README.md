@@ -119,10 +119,10 @@ Once the group exists, add users to it so they get group access:
 ## Input / Output Redirection
 
 **The 4 symbols**
-• ">"	Saves output to a file and overwrites it	ls > files.txt
-• ">>"	Saves output to a file and adds to the end	echo "hi" >> notes.txt
-• "2>"	Saves errors to a file	ls /fake 2> errors.txt
-• "|"	Sends one command's output into another command	cat log.txt | grep "error"
+">"	Saves output to a file and overwrites it	ls > files.txt
+">>"	Saves output to a file and adds to the end	echo "hi" >> notes.txt
+"2>"	Saves errors to a file	ls /fake 2> errors.txt
+"|"	Sends one command's output into another command	cat log.txt | grep "error"
 
 
 ## Quick practice
