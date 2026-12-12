@@ -118,22 +118,12 @@ Once the group exists, add users to it so they get group access:
 
 ## Input / Output Redirection
 
-**The 3 streams**
-Every command works with three streams:
-
-**Stream	Name	What it is	Default**
-Input	stdin	What goes into a command	Keyboard
-Output	stdout	Normal results	Screen
-Errors	stderr	Error messages	Screen
-
-*Output and errors both show on screen, but they are separate streams. That is why they can be sent to different places.
-
 **The 4 symbols**
-Symbol	What it does	Example
-">"	Saves output to a file and overwrites it	ls > files.txt
-">>"	Saves output to a file and adds to the end	echo "hi" >> notes.txt
-"2>"	Saves errors to a file	ls /fake 2> errors.txt
-"|"	Sends one command's output into another command	cat log.txt | grep "error"
+• ">"	Saves output to a file and overwrites it	ls > files.txt
+• ">>"	Saves output to a file and adds to the end	echo "hi" >> notes.txt
+• "2>"	Saves errors to a file	ls /fake 2> errors.txt
+• "|"	Sends one command's output into another command	cat log.txt | grep "error"
+
 
 ## Quick practice
 
