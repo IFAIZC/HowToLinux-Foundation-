@@ -127,8 +127,9 @@ Once the group exists, add users to it so they get group access:
 | `2>` | Saves errors to a file | `ls /fake 2> errors.txt` |
 | `I` | 	Sends one command's output into another command| `cat log.txt I grep "error"` |
 
-**How I use ">" and "|" together :**
-- echo "testing I/0" > files.txt
+**How I use those symbols**
+- echo "testing I/0" > files.txt (*Hey, save and add "x" this output into files.txt)
+- echo "hi world" >> files.txt (*Hey, save and add "x" to the end of files.txt)
 - cat files.txt | grep "testing" (*Hey, please open files.txt AND find the word "testing")
 - `testing` I/O
 
