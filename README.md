@@ -122,10 +122,10 @@ Once the group exists, add users to it so they get group access:
 
 | Command | What it does | Example |
 |---|---|---|
-| `head -n 10 <file>` | Show the **first** 10 lines | `head -n 10 log.txt` |
-| `tail -n 10 <file>` | Show the **last** 10 lines | `tail -n 10 log.txt` |
-| `head -n 10 <file>` | Show the **first** 10 lines | `head -n 10 log.txt` |
-| `tail -n 10 <file>` | Show the **last** 10 lines | `tail -n 10 log.txt` |
+| `>` | 	Saves output to a file and overwrites it | `echo "Hi world" > world.txt` |
+| `>>` | 	Saves output to a file and adds to the end | `echo "hi" >> notes.txt` |
+| `2>` | Saves errors to a file | `ls /fake 2> errors.txt` |
+| `|` | 	Sends one command's output into another command| `cat log.txt | grep "error"` |
 
 
 ## Quick practice
