@@ -124,6 +124,8 @@ Once the group exists, add users to it so they get group access:
 |---|---|---|
 | `head -n 10 <file>` | Show the **first** 10 lines | `head -n 10 log.txt` |
 | `tail -n 10 <file>` | Show the **last** 10 lines | `tail -n 10 log.txt` |
+| `head -n 10 <file>` | Show the **first** 10 lines | `head -n 10 log.txt` |
+| `tail -n 10 <file>` | Show the **last** 10 lines | `tail -n 10 log.txt` |
 
 
 ## Quick practice
