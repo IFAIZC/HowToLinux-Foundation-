@@ -127,10 +127,10 @@ Once the group exists, add users to it so they get group access:
 | `2>` | Saves errors to a file | `ls /fake 2> errors.txt` |
 | `I` | 	Sends one command's output into another command| `cat log.txt I grep "error"` |
 
-**How I chain `>` and `I` together :**
-- cat files.txt | grep "testing"
-- testing I/O
-
+**How I use ">" and "|" together :**
+- echo "testing I/0" > files.txt
+- cat files.txt | grep "testing" (*Hey, please open files.txt AND find the word "testing")
+- `testing` I/O
 
 ## Quick practice
 
